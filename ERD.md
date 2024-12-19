@@ -1,5 +1,6 @@
 # ERD
 ![image](https://github.com/user-attachments/assets/58b97042-3149-4acf-94a8-09849becf524)
+https://www.erdcloud.com/d/q7He9ZKt4se3buCKD
 
 ## 엔티티간의 연관관계
 ### Users ↔ Cart
